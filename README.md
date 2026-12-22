@@ -6,3 +6,5 @@ Gestion des réservations de salles : deux créneaux ne peuvent pas se chevauche
 mvn clean verify
 java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
 ```
+
+Intégration continue : voir `.github/workflows/ci.yml`.
